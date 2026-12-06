@@ -38,6 +38,7 @@ Screenshot showing expenses filtered by Food.
 3. Mobile View
 
 Screenshot showing the app on a phone screen.
+Screenshot_2026-12-06-23-17-11-764_com.android.chrome.jpg
 
 How to Run the Project
 
