@@ -1,8 +1,51 @@
-# React + Vite
+Pocket Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that helps users track their daily spending and manage expenses.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Add new expenses.
+- Choose expense categories.
+- View total spending.
+- Filter expenses by category.
+- Delete expenses.
+- Save expenses using localStorage.
+- Responsive mobile-friendly design.
+
+Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Vite
+- localStorage
+
+Live Demo
+
+https://pocket-expense-track-j0a7.bolt.host
+
+Screenshots
+
+1. All Expenses
+
+Screenshot showing all expenses and the total.
+
+2. Filtered Expenses
+
+Screenshot showing expenses filtered by Food.
+
+3. Mobile View
+
+Screenshot showing the app on a phone screen.
+
+How to Run the Project
+
+1. Clone this repository.
+2. Run "npm install".
+3. Run "npm run dev".
+4. Open the local link provided in the terminal.
+
+Author:Israel
+
+Created as part of my Week 7 assignment.
